@@ -1,0 +1,6 @@
+{
+  "name": "Ashraf — 3D Developer Portfolio",
+  "description": "Interactive playable 3D open-world developer portfolio by Ashraf, Front-End Developer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
